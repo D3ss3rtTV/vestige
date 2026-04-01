@@ -1,0 +1,21 @@
+id: spokeo
+name: Spokeo
+url: https://www.spokeo.com/optout
+method: form
+fields:
+  - name: email
+    type: input
+    selector: "#email"
+  - name: first_name
+    type: input
+    selector: "#first-name"
+  - name: last_name
+    type: input
+    selector: "#last-name"
+recaptcha: false
+recheck_days: 90
+tags:
+  - people-search
+  - aggregator
+notes: "Confirmation email sent after submission. Check your inbox."
+manual_steps: null

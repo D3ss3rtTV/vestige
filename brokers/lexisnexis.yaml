@@ -1,0 +1,14 @@
+id: lexisnexis
+name: LexisNexis
+url: https://optout.lexisnexis.com
+method: manual
+recheck_days: 180
+tags:
+  - background-check
+  - id-required
+notes: "Requires government-issued ID upload. Allow up to 30 days for processing."
+manual_steps: |
+  1. Visit https://optout.lexisnexis.com
+  2. Complete the identity verification form
+  3. Upload a copy of a government-issued ID
+  4. Submit and record your confirmation number

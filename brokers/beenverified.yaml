@@ -1,0 +1,24 @@
+id: beenverified
+name: BeenVerified
+url: https://www.beenverified.com/app/optout/search
+method: form
+fields:
+  - name: first_name
+    type: input
+    selector: "input[name='firstName']"
+  - name: last_name
+    type: input
+    selector: "input[name='lastName']"
+  - name: city
+    type: input
+    selector: "input[name='city']"
+  - name: state
+    type: input
+    selector: "input[name='state']"
+recaptcha: false
+recheck_days: 90
+tags:
+  - people-search
+  - background-check
+notes: "Opt-out confirmation sent to the email on file."
+manual_steps: null

@@ -1,0 +1,27 @@
+id: intelius
+name: Intelius
+url: https://www.intelius.com/opt-out/submit/
+method: form
+fields:
+  - name: first_name
+    type: input
+    selector: "input[name='first_name']"
+  - name: last_name
+    type: input
+    selector: "input[name='last_name']"
+  - name: city
+    type: input
+    selector: "input[name='city_name']"
+  - name: state
+    type: input
+    selector: "select[name='state']"
+  - name: email
+    type: input
+    selector: "input[name='email']"
+recaptcha: false
+recheck_days: 90
+tags:
+  - people-search
+  - aggregator
+notes: "Confirmation email sent. Processing may take up to 72 hours."
+manual_steps: null

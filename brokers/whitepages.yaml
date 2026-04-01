@@ -1,0 +1,24 @@
+id: whitepages
+name: Whitepages
+url: https://www.whitepages.com/suppression_requests
+method: form
+fields:
+  - name: first_name
+    type: input
+    selector: "input[name='firstname']"
+  - name: last_name
+    type: input
+    selector: "input[name='lastname']"
+  - name: city
+    type: input
+    selector: "input[name='city']"
+  - name: state
+    type: input
+    selector: "input[name='state']"
+recaptcha: true
+recheck_days: 180
+tags:
+  - people-search
+  - aggregator
+notes: "reCAPTCHA present — may require manual completion."
+manual_steps: null

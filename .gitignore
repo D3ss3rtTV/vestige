@@ -1,0 +1,24 @@
+# Build output
+vestige
+/dist/
+
+# Test artifacts
+*.test
+*.out
+
+# SQLite databases (local state — never commit)
+*.db
+*.db-shm
+*.db-wal
+
+# Go module download cache
+vendor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
